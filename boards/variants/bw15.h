@@ -39,8 +39,8 @@
 
 // Serial ports
 // ------------
-#define PIN_SERIAL0_RX   13u // PIN_A13
-#define PIN_SERIAL0_TX   14u // PIN_A14
+#define PIN_SERIAL0_RX   14u // PIN_A13
+#define PIN_SERIAL0_TX   13u // PIN_A14
 #define PIN_SERIAL1_CTS  4u  // PIN_A4
 #define PIN_SERIAL1_RX_0 2u  // PIN_A2
 #define PIN_SERIAL1_RX_1 0u  // PIN_A0
@@ -50,8 +50,8 @@
 #define PIN_SERIAL2_RTS  20u // PIN_A20
 #define PIN_SERIAL2_RX   15u // PIN_A15
 #define PIN_SERIAL2_TX   16u // PIN_A16
-#define PINS_SERIAL0_RX  (pin_size_t[]){13u}
-#define PINS_SERIAL0_TX  (pin_size_t[]){14u}
+#define PINS_SERIAL0_RX  (pin_size_t[]){14u}
+#define PINS_SERIAL0_TX  (pin_size_t[]){13u}
 #define PINS_SERIAL1_CTS (pin_size_t[]){4u}
 #define PINS_SERIAL1_RX  (pin_size_t[]){2u, 0u}
 #define PINS_SERIAL1_TX  (pin_size_t[]){3u, 1u}
